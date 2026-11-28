@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "unlocked_count": 0,
+  "achievements": [
+    {
+      "id": "badge_first_step",
+      "title": "First Step!",
+      "description": "Complete your very first grammar lesson",
+      "icon_name": "school",
+      "target_value": 1,
+      "current_value": 0,
+      "is_unlocked": false,
+      "unlocked_at": null,
+      "category": "lesson"
+    },
+    {
+      "id": "badge_tense_detective",
+      "title": "Tense Detective",
+      "description": "Learn 4 different English tenses",
+      "icon_name": "search",
+      "target_value": 4,
+      "current_value": 0,
+      "is_unlocked": false,
+      "unlocked_at": null,
+      "category": "tense"
+    },
+    {
+      "id": "badge_tense_master",
+      "title": "Tense Master",
+      "description": "Master all 12 English tenses",
+      "icon_name": "military_tech",
+      "target_value": 12,
+      "current_value": 0,
+      "is_unlocked": false,
+      "unlocked_at": null,
+      "category": "tense"
+    },
+    {
+      "id": "badge_transformer",
+      "title": "Sentence Wizard",
+      "description": "Transform 10 sentences correctly",
+      "icon_name": "auto_fix_high",
+      "target_value": 10,
+      "current_value": 0,
+      "is_unlocked": false,
+      "unlocked_at": null,
+      "category": "transformation"
+    },
+    {
+      "id": "badge_quiz_champion",
+      "title": "Quiz Whiz",
+      "description": "Score 100% on any grammar quiz",
+      "icon_name": "emoji_events",
+      "target_value": 1,
+      "current_value": 0,
+      "is_unlocked": false,
+      "unlocked_at": null,
+      "category": "quiz"
+    },
+    {
+      "id": "badge_streak_3",
+      "title": "Consistency Star",
+      "description": "Practice 3 days in a row",
+      "icon_name": "local_fire_department",
+      "target_value": 3,
+      "current_value": 1,
+      "is_unlocked": false,
+      "unlocked_at": null,
+      "category": "streak"
+    },
+    {
+      "id": "badge_streak_7",
+      "title": "Super 7 Streak",
+      "description": "Practice 7 days in a row and earn 100 bonus points!",
+      "icon_name": "whatshot",
+      "target_value": 7,
+      "current_value": 1,
+      "is_unlocked": false,
+      "unlocked_at": null,
+      "category": "streak"
+    },
+    {
+      "id": "badge_point_collector",
+      "title": "Point Collector",
+      "description": "Earn 500 total points",
+      "icon_name": "stars",
+      "target_value": 500,
+      "current_value": 0,
+      "is_unlocked": false,
+      "unlocked_at": null,
+      "category": "points"
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "schema_version": 1,
+  "tenses": [
+    {
+      "id": "simple_present",
+      "name": "Simple Present Tense",
+      "time_period": "Present",
+      "kid_title": "Habits & Everyday Magic! ☀️",
+      "formula_positive": "Subject + V1 (s/es) + Object",
+      "formula_negative": "Subject + do/does not + V1 + Object",
+      "formula_interrogative": "Do/Does + Subject + V1 + Object?",
+      "theory": "We use Simple Present for things that happen every day, habits, routines, or facts that are always true (like the sun rises in the east!).",
+      "kid_rule": "Special rule: When the subject is He, She, or It, add 's' or 'es' to the action verb! (He reads, She plays). For I, You, We, They, use the base verb (I read, We play).",
+      "time_clues": ["every day", "always", "usually", "often", "sometimes", "on Sundays"],
+      "positive_examples": [
+        "I read a storybook every night.",
+        "The sun shines brightly.",
+        "She drinks fresh milk every morning."
+      ],
+      "negative_examples": [
+        "I do not eat spicy food.",
+        "He does not like bitter vegetables.",
+        "They do not play in the rain."
+      ],
+      "interrogative_examples": [
+        "Do you play the piano?",
+        "Does she go to school by bus?",
+        "Do birds sing in the morning?"
+      ],
+      "practice_sentences": [
+        {"sentence": "Emma (paint/paints) a pretty picture.", "answer": "paints", "explanation": "Emma is singular (She), so we add -s."},
+        {"sentence": "They (watch/watches) cartoons together.", "answer": "watch", "explanation": "They is plural, so we use base verb watch."}
+      ]
+    },
+    {
+      "id": "present_continuous",
+      "name": "Present Continuous Tense",
+      "time_period": "Present",
+      "kid_title": "Happening Right Now! ⏱️",
+      "formula_positive": "Subject + am/is/are + V-ing + Object",
+      "formula_negative": "Subject + am/is/are not + V-ing + Object",
+      "formula_interrogative": "Am/Is/Are + Subject + V-ing + Object?",
+      "theory": "Use this tense when an action is happening right at this very moment while you are talking about it!",
+      "kid_rule": "Helping verb friends: 'I am', 'He/She/It is', 'We/You/They are' + add '-ing' to the action word! (jumping, singing, reading).",
+      "time_clues": ["now", "right now", "at the moment", "currently", "look!"],
+      "positive_examples": [
+        "I am reading an exciting book right now.",
+        "The puppy is chasing a red ball.",
+        "We are drawing funny animals."
+      ],
+      "negative_examples": [
+        "I am not watching television now.",
+        "He is not sleeping in the room.",
+        "They are not shouting in class."
+      ],
+      "interrogative_examples": [
+        "Are you listening to music?",
+        "Is mom cooking dinner in the kitchen?",
+        "Are the children playing outside?"
+      ],
+      "practice_sentences": [
+        {"sentence": "Look! The baby (is smiling/smiles).", "answer": "is smiling", "explanation": "'Look!' means it is happening right now."},
+        {"sentence": "We (are eating/am eating) lunch.", "answer": "are eating", "explanation": "We takes 'are'."}
+      ]
+    },
+    {
+      "id": "present_perfect",
+      "name": "Present Perfect Tense",
+      "time_period": "Present",
+      "kid_title": "Just Finished & Fresh! ✨",
+      "formula_positive": "Subject + have/has + V3 (Past Participle) + Object",
+      "formula_negative": "Subject + have/has not + V3 + Object",
+      "formula_interrogative": "Have/Has + Subject + V3 + Object?",
+      "theory": "Use Present Perfect when an action is completely finished, but its effect matters right now! Like when your hands are clean because you have washed them.",
+      "kid_rule": "Use 'has' with He/She/It and 'have' with I/You/We/They. Use the 3rd form of the verb (V3: eaten, seen, finished, done).",
+      "time_clues": ["already", "just", "yet", "ever", "never", "recently"],
+      "positive_examples": [
+        "I have finished all my homework.",
+        "She has eaten a delicious apple.",
+        "They have cleaned their bedroom."
+      ],
+      "negative_examples": [
+        "I have not seen that movie yet.",
+        "He has not found his blue pencil.",
+        "We have not visited the museum."
+      ],
+      "interrogative_examples": [
+        "Have you brushed your teeth?",
+        "Has she finished her puzzle?",
+        "Have they arrived home safely?"
+      ],
+      "practice_sentences": [
+        {"sentence": "I have (write/written) a letter to grandma.", "answer": "written", "explanation": "After have/has, use V3 (written)."},
+        {"sentence": "Leo has (lose/lost) his red ball.", "answer": "lost", "explanation": "After has, use V3 (lost)."}
+      ]
+    },
+    {
+      "id": "present_perfect_continuous",
+      "name": "Present Perfect Continuous Tense",
+      "time_period": "Present",
+      "kid_title": "Started Before, Still Going! ⏳",
+      "formula_positive": "Subject + have/has been + V-ing + Object",
+      "formula_negative": "Subject + have/has not been + V-ing + Object",
+      "formula_interrogative": "Have/Has + Subject + been + V-ing + Object?",
+      "theory": "Use this when you started doing something in the past and you are STILL doing it right now! Like reading for 2 hours.",
+      "kid_rule": "Subject + have/has + been + verb with -ing! Use 'since' for starting point (since morning) and 'for' for duration (for two hours).",
+      "time_clues": ["for 2 hours", "since morning", "all day", "all week", "lately"],
+      "positive_examples": [
+        "I have been reading this story for one hour.",
+        "It has been raining since morning.",
+        "The boys have been playing football all afternoon."
+      ],
+      "negative_examples": [
+        "I have not been feeling well lately.",
+        "She has not been practicing the piano today.",
+        "They have not been studying for long."
+      ],
+      "interrogative_examples": [
+        "Have you been waiting for me?",
+        "Has it been snowing all night?",
+        "Have they been working on the project?"
+      ],
+      "practice_sentences": [
+        {"sentence": "She has been (swim/swimming) for an hour.", "answer": "swimming", "explanation": "Use V-ing with have/has been."},
+        {"sentence": "We (have/has) been waiting since 2 o'clock.", "answer": "have", "explanation": "We takes 'have'."}
+      ]
+    },
+    {
+      "id": "simple_past",
+      "name": "Simple Past Tense",
+      "time_period": "Past",
+      "kid_title": "Yesterday's Adventure! 📖",
+      "formula_positive": "Subject + V2 (Past Form) + Object",
+      "formula_negative": "Subject + did not + V1 + Object",
+      "formula_interrogative": "Did + Subject + V1 + Object?",
+      "theory": "Use Simple Past for actions that started and finished in the past. It is completely over!",
+      "kid_rule": "Regular verbs add '-ed' (play -> played, jump -> jumped). Irregular verbs change form (eat -> ate, go -> went, see -> saw). In negative and questions, 'did' takes the base verb V1!",
+      "time_clues": ["yesterday", "last night", "two days ago", "in 2020", "last week"],
+      "positive_examples": [
+        "I visited the zoo yesterday.",
+        "Mia baked sweet chocolate cookies last night.",
+        "The cat caught a toy mouse."
+      ],
+      "negative_examples": [
+        "I did not watch the cartoon yesterday.",
+        "He did not break the blue cup.",
+        "We did not go to the park."
+      ],
+      "interrogative_examples": [
+        "Did you sleep well last night?",
+        "Did she finish her drawing?",
+        "Did they enjoy the birthday party?"
+      ],
+      "practice_sentences": [
+        {"sentence": "Yesterday, we (go/went) to the beach.", "answer": "went", "explanation": "Past form of go is went."},
+        {"sentence": "I did not (see/saw) the shooting star.", "answer": "see", "explanation": "After 'did not', always use base verb V1."}
+      ]
+    },
+    {
+      "id": "past_continuous",
+      "name": "Past Continuous Tense",
+      "time_period": "Past",
+      "kid_title": "In the Middle of It Yesterday! 🎨",
+      "formula_positive": "Subject + was/were + V-ing + Object",
+      "formula_negative": "Subject + was/were not + V-ing + Object",
+      "formula_interrogative": "Was/Were + Subject + V-ing + Object?",
+      "theory": "Use this when you were in the middle of doing something at a specific moment in the past. Like when the phone rang, you were eating breakfast!",
+      "kid_rule": "I/He/She/It + WAS + V-ing | You/We/They + WERE + V-ing.",
+      "time_clues": ["at 5 PM yesterday", "while", "when", "all evening yesterday"],
+      "positive_examples": [
+        "I was doing my puzzle at 4 o'clock yesterday.",
+        "The birds were singing when the sun came up.",
+        "She was reading a comic book when I called."
+      ],
+      "negative_examples": [
+        "I was not sleeping when you knocked.",
+        "He was not paying attention in the game.",
+        "They were not fighting over the toy."
+      ],
+      "interrogative_examples": [
+        "Were you playing soccer at 5 PM?",
+        "Was she drawing a picture?",
+        "Were the stars shining brightly?"
+      ],
+      "practice_sentences": [
+        {"sentence": "They (was/were) dancing happily.", "answer": "were", "explanation": "They takes 'were'."},
+        {"sentence": "He was (eat/eating) cereal when I arrived.", "answer": "eating", "explanation": "After was/were, use V-ing."}
+      ]
+    },
+    {
+      "id": "past_perfect",
+      "name": "Past Perfect Tense",
+      "time_period": "Past",
+      "kid_title": "The Earlier Past! 🕰️",
+      "formula_positive": "Subject + had + V3 + Object",
+      "formula_negative": "Subject + had not + V3 + Object",
+      "formula_interrogative": "Had + Subject + V3 + Object?",
+      "theory": "When two things happened in the past, the ONE THAT HAPPENED FIRST uses Past Perfect with 'had + V3'!",
+      "kid_rule": "Very easy rule: Everybody uses 'had' (I had, you had, he had, they had) + V3!",
+      "time_clues": ["before", "after", "by the time", "already", "when"],
+      "positive_examples": [
+        "The train had left before we reached the station.",
+        "She had eaten breakfast before going to school.",
+        "I had cleaned my desk before mom came home."
+      ],
+      "negative_examples": [
+        "I had not met him before the party.",
+        "She had not locked the door before she left.",
+        "They had not seen the ocean before this trip."
+      ],
+      "interrogative_examples": [
+        "Had you finished your lunch before the bell rang?",
+        "Had the movie started when you sat down?",
+        "Had they practiced before the concert?"
+      ],
+      "practice_sentences": [
+        {"sentence": "She had (go/gone) home before it rained.", "answer": "gone", "explanation": "Use V3 (gone) after had."},
+        {"sentence": "The bell had (ring/rung) before we entered.", "answer": "rung", "explanation": "V3 of ring is rung."}
+      ]
+    },
+    {
+      "id": "past_perfect_continuous",
+      "name": "Past Perfect Continuous Tense",
+      "time_period": "Past",
+      "kid_title": "Going on for a While in the Past! 🚂",
+      "formula_positive": "Subject + had been + V-ing + Object",
+      "formula_negative": "Subject + had not been + V-ing + Object",
+      "formula_interrogative": "Had + Subject + been + V-ing + Object?",
+      "theory": "Use this for an action that was going on for some time in the past BEFORE another past action happened.",
+      "kid_rule": "Subject + had been + V-ing! All subjects use 'had been'!",
+      "time_clues": ["for two hours before", "since morning before", "all day until"],
+      "positive_examples": [
+        "He had been running for an hour before he rested.",
+        "They had been playing outside when it started raining.",
+        "She was tired because she had been studying all afternoon."
+      ],
+      "negative_examples": [
+        "He had not been practicing before the match.",
+        "I had not been waiting very long when the bus arrived.",
+        "They had not been sleeping well before the exam."
+      ],
+      "interrogative_examples": [
+        "Had you been waiting long before the doctor called you?",
+        "Had it been raining before you woke up?",
+        "Had they been walking for hours?"
+      ],
+      "practice_sentences": [
+        {"sentence": "The ground was wet because it had been (rain/raining).", "answer": "raining", "explanation": "Use V-ing with had been."},
+        {"sentence": "I had (be/been) sleeping before the alarm rang.", "answer": "been", "explanation": "Use 'been' with had + V-ing."}
+      ]
+    },
+    {
+      "id": "simple_future",
+      "name": "Simple Future Tense",
+      "time_period": "Future",
+      "kid_title": "Tomorrow's Dreams! 🚀",
+      "formula_positive": "Subject + will + V1 + Object",
+      "formula_negative": "Subject + will not (won't) + V1 + Object",
+      "formula_interrogative": "Will + Subject + V1 + Object?",
+      "theory": "Use Simple Future to talk about things that will happen later, tomorrow, or next year!",
+      "kid_rule": "Just add 'will' before the action word! 'I will go', 'She will sing', 'We will play'.",
+      "time_clues": ["tomorrow", "next week", "later", "soon", "in the future"],
+      "positive_examples": [
+        "I will visit the amusement park tomorrow.",
+        "We will build a giant sandcastle at the beach.",
+        "The robot will clean the room."
+      ],
+      "negative_examples": [
+        "I will not forget your birthday.",
+        "He will not go to bed late tonight.",
+        "They will not be angry with you."
+      ],
+      "interrogative_examples": [
+        "Will you come to my party?",
+        "Will it rain tomorrow afternoon?",
+        "Will the teacher give us a storybook?"
+      ],
+      "practice_sentences": [
+        {"sentence": "Tomorrow, my uncle (will bring/brought) a puppy.", "answer": "will bring", "explanation": "Tomorrow indicates future."},
+        {"sentence": "We will (play/playing) chess after school.", "answer": "play", "explanation": "After 'will', always use base verb V1."}
+      ]
+    },
+    {
+      "id": "future_continuous",
+      "name": "Future Continuous Tense",
+      "time_period": "Future",
+      "kid_title": "In Action Tomorrow! 🛸",
+      "formula_positive": "Subject + will be + V-ing + Object",
+      "formula_negative": "Subject + will not be + V-ing + Object",
+      "formula_interrogative": "Will + Subject + be + V-ing + Object?",
+      "theory": "Use this when you will be in the middle of doing something at a specific future time. Like 'At 10 AM tomorrow, I will be flying in an airplane!'",
+      "kid_rule": "Subject + will be + verb with -ing! (will be playing, will be dancing).",
+      "time_clues": ["this time tomorrow", "at 8 o'clock tonight", "all day tomorrow"],
+      "positive_examples": [
+        "This time tomorrow, I will be swimming in the pool.",
+        "She will be celebrating her birthday on Saturday.",
+        "We will be flying to London next Monday."
+      ],
+      "negative_examples": [
+        "I will not be watching television at 10 PM.",
+        "He will not be working this weekend.",
+        "They will not be playing in the rain."
+      ],
+      "interrogative_examples": [
+        "Will you be sleeping when I arrive?",
+        "Will she be wearing her new princess dress?",
+        "Will they be traveling together?"
+      ],
+      "practice_sentences": [
+        {"sentence": "At 3 PM, we will be (drive/driving) home.", "answer": "driving", "explanation": "After will be, use V-ing."},
+        {"sentence": "She will (be/been) sleeping at midnight.", "answer": "be", "explanation": "Use 'will be' for Future Continuous."}
+      ]
+    },
+    {
+      "id": "future_perfect",
+      "name": "Future Perfect Tense",
+      "time_period": "Future",
+      "kid_title": "Done & Done by Tomorrow! 🏆",
+      "formula_positive": "Subject + will have + V3 + Object",
+      "formula_negative": "Subject + will not have + V3 + Object",
+      "formula_interrogative": "Will + Subject + have + V3 + Object?",
+      "theory": "Use this when an action WILL BE COMPLETED by a certain time in the future! Like 'By 6 PM, I will have finished my homework.'",
+      "kid_rule": "Subject + will have + V3 (Past Participle)! Everyone uses 'will have'!",
+      "time_clues": ["by tomorrow", "by 5 PM", "by next year", "by the time"],
+      "positive_examples": [
+        "By dinner time, I will have read the whole chapter.",
+        "She will have graduated by next year.",
+        "They will have built the treehouse by Sunday."
+      ],
+      "negative_examples": [
+        "I will not have finished the puzzle by noon.",
+        "He will not have left the house before 8 AM.",
+        "We will not have saved enough coins by Friday."
+      ],
+      "interrogative_examples": [
+        "Will you have completed the project by tomorrow?",
+        "Will the baker have baked the bread by morning?",
+        "Will the flowers have bloomed by spring?"
+      ],
+      "practice_sentences": [
+        {"sentence": "By sunset, they will have (arrive/arrived) home.", "answer": "arrived", "explanation": "Use V3 after will have."},
+        {"sentence": "I will have (clean/cleaned) my room before dinner.", "answer": "cleaned", "explanation": "Use V3 (cleaned) for Future Perfect."}
+      ]
+    },
+    {
+      "id": "future_perfect_continuous",
+      "name": "Future Perfect Continuous Tense",
+      "time_period": "Future",
+      "kid_title": "Endurance Champion of the Future! 🌟",
+      "formula_positive": "Subject + will have been + V-ing + Object",
+      "formula_negative": "Subject + will not have been + V-ing + Object",
+      "formula_interrogative": "Will + Subject + have been + V-ing + Object?",
+      "theory": "Use this to describe an ongoing action that will continue up to a future point in time and measure how long it will have been happening!",
+      "kid_rule": "Subject + will have been + V-ing! (will have been studying for 3 hours).",
+      "time_clues": ["by next month for 2 years", "by 5 PM for 4 hours"],
+      "positive_examples": [
+        "By 5 o'clock, I will have been reading for two hours.",
+        "Next month, she will have been living here for one year.",
+        "They will have been practicing dance all day by evening."
+      ],
+      "negative_examples": [
+        "I will not have been working here long enough by June.",
+        "He will not have been resting for more than 10 minutes.",
+        "We will not have been driving all night."
+      ],
+      "interrogative_examples": [
+        "Will you have been studying for three hours by 9 PM?",
+        "Will she have been waiting a long time before the train arrives?",
+        "Will they have been traveling all morning?"
+      ],
+      "practice_sentences": [
+        {"sentence": "By next week, I will have been (learn/learning) piano for a year.", "answer": "learning", "explanation": "Use V-ing with will have been."},
+        {"sentence": "They will have (be/been) sleeping for 8 hours.", "answer": "been", "explanation": "Formula is will have been + V-ing."}
+      ]
+    }
+  ]
+}

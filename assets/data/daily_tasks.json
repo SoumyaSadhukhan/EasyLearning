@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-23",
+  "all_completed": false,
+  "completion_bonus_claimed": false,
+  "tasks": [
+    {
+      "id": "task_1",
+      "title": "Tense Explorer",
+      "description": "Answer 5 tense quiz questions correctly",
+      "target_count": 5,
+      "current_count": 0,
+      "points_reward": 20,
+      "is_completed": false,
+      "type": "quiz_tenses"
+    },
+    {
+      "id": "task_2",
+      "title": "Magic Sentence Maker",
+      "description": "Complete 3 sentence transformations",
+      "target_count": 3,
+      "current_count": 0,
+      "points_reward": 20,
+      "is_completed": false,
+      "type": "transformation"
+    },
+    {
+      "id": "task_3",
+      "title": "Grammar Star",
+      "description": "Read and complete 1 grammar lesson",
+      "target_count": 1,
+      "current_count": 0,
+      "points_reward": 20,
+      "is_completed": false,
+      "type": "lesson_read"
+    },
+    {
+      "id": "task_4",
+      "title": "Verb Champion",
+      "description": "Solve 5 verb identification questions",
+      "target_count": 5,
+      "current_count": 0,
+      "points_reward": 20,
+      "is_completed": false,
+      "type": "quiz_verbs"
+    }
+  ]
+}

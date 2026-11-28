@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "sound_effects_enabled": true,
+  "haptic_feedback_enabled": true,
+  "child_friendly_mode": true,
+  "font_size_scale": 1.0,
+  "app_theme": "colorful",
+  "daily_reminder_enabled": true,
+  "last_backup_date": null
+}

@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "nouns",
+      "title": "Nouns (Naming Words)",
+      "category": "Parts of Speech",
+      "icon": "pets",
+      "color": "#4A90E2",
+      "summary": "A noun is a name of a person, animal, place, or thing!",
+      "theory": "Everything around us has a name! When you see a cute puppy, go to school, read a book, or hug your mom, all those words are Nouns.",
+      "kid_tip": "Tip: If you can see, touch, or visit it, it's probably a noun!",
+      "rules": [
+        "Person: teacher, doctor, friend, sister",
+        "Place: park, school, beach, zoo, home",
+        "Animal: dog, cat, tiger, rabbit, elephant",
+        "Thing: ball, pencil, chair, car, apple",
+        "Special names (Proper Nouns) always start with a CAPITAL letter: Emma, London, Monday"
+      ],
+      "examples": [
+        {"sentence": "The dog barks loudly.", "highlight": "dog"},
+        {"sentence": "Emma reads a colorful book.", "highlight": "Emma, book"},
+        {"sentence": "We play soccer in the park.", "highlight": "soccer, park"}
+      ]
+    },
+    {
+      "id": "pronouns",
+      "title": "Pronouns (Substitute Words)",
+      "category": "Parts of Speech",
+      "icon": "people",
+      "color": "#8E44AD",
+      "summary": "Pronouns replace nouns so we don't repeat names again and again!",
+      "theory": "Instead of saying 'Leo is good. Leo likes apples. Leo has a dog', we can say 'Leo is good. He likes apples. He has a dog!' 'He' is a pronoun.",
+      "kid_tip": "Tip: Use 'He' for a boy, 'She' for a girl, and 'It' for things and animals!",
+      "rules": [
+        "I, You, We, They, He, She, It (Subject Pronouns)",
+        "Me, You, Us, Them, Him, Her, It (Object Pronouns)",
+        "Use 'I' when talking about yourself (always capitalized!)",
+        "Use 'We' when you and your friends do something together"
+      ],
+      "examples": [
+        {"sentence": "Sam loves toys. He plays every day.", "highlight": "He"},
+        {"sentence": "Mia is singing. She has a sweet voice.", "highlight": "She"},
+        {"sentence": "The cat is sleeping. It is very soft.", "highlight": "It"}
+      ]
+    },
+    {
+      "id": "verbs",
+      "title": "Verbs (Action Words)",
+      "category": "Parts of Speech",
+      "icon": "directions_run",
+      "color": "#E74C3C",
+      "summary": "Verbs tell us what someone or something is DOING!",
+      "theory": "A verb is the engine of a sentence. Without a verb, a sentence cannot move! Every action you do is a verb: jump, smile, dance, eat, and think.",
+      "kid_tip": "Tip: If you can DO it with your body or mind, it's an action verb!",
+      "rules": [
+        "Action Verbs: run, jump, sing, swim, read, cook",
+        "Helping Verbs: is, am, are, was, were, has, have, will",
+        "With He/She/It in the present, we add -s or -es: She walks, He eats"
+      ],
+      "examples": [
+        {"sentence": "Birds fly in the blue sky.", "highlight": "fly"},
+        {"sentence": "Oliver runs very fast.", "highlight": "runs"},
+        {"sentence": "They are eating sweet apples.", "highlight": "are eating"}
+      ]
+    },
+    {
+      "id": "adjectives",
+      "title": "Adjectives (Describing Words)",
+      "category": "Parts of Speech",
+      "icon": "palette",
+      "color": "#F39C12",
+      "summary": "Adjectives give color, size, shape, and feeling to nouns!",
+      "theory": "Adjectives describe nouns! Instead of just 'a dog', you can say 'a fluffy, friendly, little brown dog!' Adjectives paint colorful pictures in our minds.",
+      "kid_tip": "Tip: Ask yourself: What kind? How many? What color?",
+      "rules": [
+        "Colors: red, blue, green, golden",
+        "Sizes: big, tiny, huge, tall, short",
+        "Feelings: happy, excited, brave, calm",
+        "Numbers: three cats, many toys, five stars"
+      ],
+      "examples": [
+        {"sentence": "She has a shiny red balloon.", "highlight": "shiny, red"},
+        {"sentence": "The little kitten is sleeping.", "highlight": "little"},
+        {"sentence": "We saw three giant giraffes.", "highlight": "three, giant"}
+      ]
+    },
+    {
+      "id": "adverbs",
+      "title": "Adverbs (How, When & Where)",
+      "category": "Parts of Speech",
+      "icon": "speed",
+      "color": "#2ECC71",
+      "summary": "Adverbs describe HOW, WHEN, or WHERE an action happens!",
+      "theory": "Adverbs add extra superpowers to verbs! Most adverbs that tell HOW end with the friendly letters '-ly': quickly, happily, softly, loudly.",
+      "kid_tip": "Tip: Look for the '-ly' ending to spot 'How' adverbs easily!",
+      "rules": [
+        "How (Manner): quietly, quickly, carefully, softly",
+        "When (Time): yesterday, today, tomorrow, now, soon",
+        "Where (Place): outside, here, there, everywhere",
+        "Frequency: always, never, often, sometimes"
+      ],
+      "examples": [
+        {"sentence": "The turtle walks slowly.", "highlight": "slowly"},
+        {"sentence": "The baby laughed happily.", "highlight": "happily"},
+        {"sentence": "We will play outside tomorrow.", "highlight": "outside, tomorrow"}
+      ]
+    },
+    {
+      "id": "prepositions",
+      "title": "Prepositions (Position Words)",
+      "category": "Parts of Speech",
+      "icon": "place",
+      "color": "#1ABC9C",
+      "summary": "Prepositions tell us WHERE something is or WHEN something happens!",
+      "theory": "Where is the mouse? Is it IN the box, ON the table, or UNDER the bed? Words like in, on, under, behind, and between tell us positions.",
+      "kid_tip": "Tip: Think of a cat and a box: a cat can be IN, ON, UNDER, or BEHIND the box!",
+      "rules": [
+        "Position: in, on, under, over, behind, between, next to",
+        "Direction: into, through, across, towards",
+        "Time: at 5 o'clock, in the morning, on Monday"
+      ],
+      "examples": [
+        {"sentence": "The cat is under the wooden table.", "highlight": "under"},
+        {"sentence": "Put your crayons in the box.", "highlight": "in"},
+        {"sentence": "The bird flew over the house.", "highlight": "over"}
+      ]
+    },
+    {
+      "id": "conjunctions",
+      "title": "Conjunctions (Joining Words)",
+      "category": "Sentence Building",
+      "icon": "link",
+      "color": "#9B59B6",
+      "summary": "Conjunctions are glue words that connect words and sentences!",
+      "theory": "Words like 'and', 'but', 'because', and 'or' connect ideas together so our sentences flow smoothly like a happy river.",
+      "kid_tip": "Tip: Remember FANBOYS or simple words: And, But, Because, Or, So!",
+      "rules": [
+        "AND connects similar ideas: I like apples AND oranges.",
+        "BUT shows opposites: He ran fast BUT missed the bus.",
+        "BECAUSE gives the reason: I wore a coat BECAUSE it was cold.",
+        "OR gives a choice: Do you want milk OR juice?"
+      ],
+      "examples": [
+        {"sentence": "I like reading and drawing.", "highlight": "and"},
+        {"sentence": "She was tired but very happy.", "highlight": "but"},
+        {"sentence": "We stayed inside because it rained.", "highlight": "because"}
+      ]
+    },
+    {
+      "id": "articles",
+      "title": "Articles (A, An, The)",
+      "category": "Sentence Building",
+      "icon": "font_download",
+      "color": "#34495E",
+      "summary": "Articles point out nouns: A, An, or The!",
+      "theory": "Use 'a' before consonant sounds (a book, a car). Use 'an' before vowel sounds (an apple, an elephant). Use 'the' when talking about a specific thing or something unique like 'the sun'!",
+      "kid_tip": "Tip: Listen to the first sound! Vowels are A, E, I, O, U.",
+      "rules": [
+        "A + Consonant sound: a dog, a cat, a house, a university",
+        "An + Vowel sound: an apple, an egg, an ice cream, an hour",
+        "The + Specific or unique thing: the moon, the teacher, the red car"
+      ],
+      "examples": [
+        {"sentence": "I ate an orange and a banana.", "highlight": "an, a"},
+        {"sentence": "The sun is shining brightly today.", "highlight": "The"},
+        {"sentence": "There is a bird on the roof.", "highlight": "a, the"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "examples": [
+    {
+      "id": "ex_1",
+      "topic_id": "nouns",
+      "title": "Nouns in the Forest",
+      "sentence": "The playful squirrel hid a tiny acorn under the mossy rock.",
+      "breakdown": [
+        {"word": "squirrel", "type": "Noun (Animal)"},
+        {"word": "acorn", "type": "Noun (Thing)"},
+        {"word": "rock", "type": "Noun (Thing)"}
+      ],
+      "explanation": "Squirrel, acorn, and rock are all naming words."
+    },
+    {
+      "id": "ex_2",
+      "topic_id": "verbs",
+      "title": "Actions on the Playground",
+      "sentence": "The children laughed and swung high on the swings.",
+      "breakdown": [
+        {"word": "laughed", "type": "Past Verb"},
+        {"word": "swung", "type": "Past Verb"}
+      ],
+      "explanation": "Laughed and swung show the actions the children did."
+    },
+    {
+      "id": "ex_3",
+      "topic_id": "adjectives",
+      "title": "The Colorful Garden",
+      "sentence": "A lovely butterfly rested on the bright red flower.",
+      "breakdown": [
+        {"word": "lovely", "type": "Adjective"},
+        {"word": "bright", "type": "Adjective"},
+        {"word": "red", "type": "Adjective"}
+      ],
+      "explanation": "Lovely, bright, and red describe how the butterfly and flower look."
+    },
+    {
+      "id": "ex_4",
+      "topic_id": "simple_present",
+      "title": "Daily Habit",
+      "sentence": "Leo brushes his teeth every morning and evening.",
+      "breakdown": [
+        {"word": "brushes", "type": "Simple Present (Leo = He, so add -es)"}
+      ],
+      "explanation": "Brushing teeth is a daily routine, so we use Simple Present."
+    },
+    {
+      "id": "ex_5",
+      "topic_id": "present_continuous",
+      "title": "Happening Now",
+      "sentence": "Listen! The cheerful birds are singing outside the window.",
+      "breakdown": [
+        {"word": "are singing", "type": "Present Continuous (are + V-ing)"}
+      ],
+      "explanation": "It is happening right now as we listen."
+    },
+    {
+      "id": "ex_6",
+      "topic_id": "simple_past",
+      "title": "Yesterday's Trip",
+      "sentence": "We sailed a wooden boat across the peaceful lake yesterday.",
+      "breakdown": [
+        {"word": "sailed", "type": "Simple Past (Regular -ed)"}
+      ],
+      "explanation": "The boat trip finished yesterday, so we use sailed."
+    },
+    {
+      "id": "ex_7",
+      "topic_id": "simple_future",
+      "title": "Tomorrow's Adventure",
+      "sentence": "Tomorrow, our family will visit the space observatory.",
+      "breakdown": [
+        {"word": "will visit", "type": "Simple Future (will + V1)"}
+      ],
+      "explanation": "Tomorrow indicates an action that will happen in the future."
+    },
+    {
+      "id": "ex_8",
+      "topic_id": "prepositions",
+      "title": "Lost and Found",
+      "sentence": "The lost kitten was hiding behind the green sofa.",
+      "breakdown": [
+        {"word": "behind", "type": "Preposition of Place"}
+      ],
+      "explanation": "'Behind' tells us the exact spot where the kitten was."
+    }
+  ]
+}

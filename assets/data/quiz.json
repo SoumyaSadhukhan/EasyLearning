@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "topic_id": "nouns",
+      "question": "Which of the following words is a Noun?",
+      "options": ["Quickly", "Elephant", "Sing", "Happy"],
+      "correct_answer": "Elephant",
+      "explanation": "Elephant is the name of an animal, making it a Noun!"
+    },
+    {
+      "id": "q2",
+      "type": "fill_in_blank",
+      "topic_id": "simple_present",
+      "question": "Mia always _____ a glass of warm milk before bed.",
+      "options": ["drink", "drinks", "drinking", "drank"],
+      "correct_answer": "drinks",
+      "explanation": "Because Mia is singular (She), we add '-s' to the verb in Simple Present."
+    },
+    {
+      "id": "q3",
+      "type": "choose_verb",
+      "topic_id": "simple_past",
+      "question": "Yesterday, the children _____ a giant sandcastle.",
+      "options": ["build", "built", "building", "builds"],
+      "correct_answer": "built",
+      "explanation": "'Yesterday' shows it happened in the past. The past form (V2) of 'build' is 'built'."
+    },
+    {
+      "id": "q4",
+      "type": "identify_tense",
+      "topic_id": "present_continuous",
+      "question": "Identify the tense: 'The monkeys are swinging from tree to tree.'",
+      "options": [
+        "Simple Present",
+        "Present Continuous",
+        "Simple Past",
+        "Future Continuous"
+      ],
+      "correct_answer": "Present Continuous",
+      "explanation": "'are + swinging' (am/is/are + V-ing) shows the Present Continuous Tense."
+    },
+    {
+      "id": "q5",
+      "type": "sentence_correction",
+      "topic_id": "simple_present",
+      "question": "Find the correct sentence:",
+      "options": [
+        "He do not likes broccoli.",
+        "He does not like broccoli.",
+        "He does not likes broccoli.",
+        "He not like broccoli."
+      ],
+      "correct_answer": "He does not like broccoli.",
+      "explanation": "In negative Simple Present with He, use 'does not' + base verb 'like' (no extra -s)."
+    },
+    {
+      "id": "q6",
+      "type": "sentence_transformation",
+      "topic_id": "simple_future",
+      "question": "Transform into Simple Future: 'I read a storybook.'",
+      "options": [
+        "I was reading a storybook.",
+        "I will read a storybook.",
+        "I have read a storybook.",
+        "I read a storybook yesterday."
+      ],
+      "correct_answer": "I will read a storybook.",
+      "explanation": "To make Simple Future, add 'will' before the base verb: 'will read'."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "topic_id": "pronouns",
+      "question": "Which pronoun replaces 'Sam and I'?",
+      "options": ["They", "We", "You", "Us"],
+      "correct_answer": "We",
+      "explanation": "When you and someone else do something together, the pronoun is 'We'!"
+    },
+    {
+      "id": "q8",
+      "type": "fill_in_blank",
+      "topic_id": "present_perfect",
+      "question": "I have _____ all the juicy strawberries.",
+      "options": ["eat", "ate", "eaten", "eating"],
+      "correct_answer": "eaten",
+      "explanation": "After 'have/has', always use the 3rd form of the verb (V3), which is 'eaten'."
+    },
+    {
+      "id": "q9",
+      "type": "choose_verb",
+      "topic_id": "past_continuous",
+      "question": "At 7 PM yesterday, they _____ dinner together.",
+      "options": ["was eating", "were eating", "are eating", "eat"],
+      "correct_answer": "were eating",
+      "explanation": "'They' is plural and takes 'were' in Past Continuous: 'were eating'."
+    },
+    {
+      "id": "q10",
+      "type": "identify_tense",
+      "topic_id": "simple_future",
+      "question": "Identify the tense: 'We will fly kites tomorrow.'",
+      "options": [
+        "Simple Future",
+        "Future Continuous",
+        "Simple Present",
+        "Past Perfect"
+      ],
+      "correct_answer": "Simple Future",
+      "explanation": "'will fly' (will + V1) indicates Simple Future Tense."
+    },
+    {
+      "id": "q11",
+      "type": "sentence_correction",
+      "topic_id": "simple_past",
+      "question": "Which sentence correctly tells about yesterday?",
+      "options": [
+        "She buyed a cute doll yesterday.",
+        "She bought a cute doll yesterday.",
+        "She buys a cute doll yesterday.",
+        "She buying a cute doll yesterday."
+      ],
+      "correct_answer": "She bought a cute doll yesterday.",
+      "explanation": "'Buy' is an irregular verb. Its past form is 'bought' (not buyed)."
+    },
+    {
+      "id": "q12",
+      "type": "sentence_transformation",
+      "topic_id": "present_continuous",
+      "question": "Transform into Present Continuous: 'She writes a letter.'",
+      "options": [
+        "She will write a letter.",
+        "She wrote a letter.",
+        "She is writing a letter.",
+        "She has written a letter."
+      ],
+      "correct_answer": "She is writing a letter.",
+      "explanation": "Formula: Subject + is + V-ing -> 'She is writing a letter.'"
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "topic_id": "adjectives",
+      "question": "Which word in this sentence is an Adjective? 'The brave firefighter saved the cat.'",
+      "options": ["firefighter", "brave", "saved", "cat"],
+      "correct_answer": "brave",
+      "explanation": "'Brave' describes what kind of firefighter he was."
+    },
+    {
+      "id": "q14",
+      "type": "fill_in_blank",
+      "topic_id": "articles",
+      "question": "Oliver saw _____ huge owl in the oak tree.",
+      "options": ["a", "an", "the", "two"],
+      "correct_answer": "a",
+      "explanation": "'Huge' begins with a consonant sound /h/, so we use 'a huge owl'."
+    },
+    {
+      "id": "q15",
+      "type": "choose_verb",
+      "topic_id": "past_perfect",
+      "question": "The train had _____ before we reached the platform.",
+      "options": ["leave", "left", "leaving", "leaves"],
+      "correct_answer": "left",
+      "explanation": "In Past Perfect with 'had', use V3: 'had left'."
+    }
+  ]
+}
